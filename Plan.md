@@ -1,5 +1,5 @@
 # Plan
-I plan　Gollum reading.
+I plan Gollum reading.
 
 ## Purpose
 
@@ -7,7 +7,7 @@ I plan　Gollum reading.
 1. We study the knowledge of Wiki/Blog application which fascinates us because it supports "easy-to-understand" writings.
 
 
-__Gollum__ is only satisfied with my purposes.
+__Gollum__ is only satisfied with our purposes.
 
 ## Process
 
