@@ -26,3 +26,12 @@ require lib/gollum.rb
 
 ### definition(line10-19)
 define default value that web server listen for and default wiki-option.
+
+### option paraser(line21-177)
+
+### get gollum path(line180)
+
+### execution app
+#### use irb(line182-240)
+
+#### start gollum app(line241-293)
