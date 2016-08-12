@@ -21,5 +21,8 @@ irb(main):001:0> $:
 * 'File.dirname(__FILE__)' return relative path that directory of this file.
 * File.join return '../lib' 
 
+What is purpose?
+require lib/gollum.rb
+
 ### definition(line10-19)
 define default value that web server listen for and default wiki-option.
