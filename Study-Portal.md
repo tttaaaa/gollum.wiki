@@ -1,6 +1,7 @@
 # Study Portal
 ## Plan
-Plan
+[Plan](https://github.com/tttaaaa/gollum/wiki/Plan)
 ## Install Memo
+[Mac](https://github.com/tttaaaa/gollum/wiki/install(Mac))
 
 ## Code Reading
