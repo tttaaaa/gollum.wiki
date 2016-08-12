@@ -1,5 +1,5 @@
 # Our Study Page
-here!
+[here!](https://github.com/tttaaaa/gollum/wiki/Study-Portal)
 
 ### Navigate this page:
 1. [Setting page titles](#page-titles)
