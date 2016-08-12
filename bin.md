@@ -22,7 +22,7 @@ irb(main):001:0> $:
 * 'File.dirname(__FILE__)' returns relative path of directory for this file.
 * File.join return '../lib' 
 
-__What is purpose?__
+__What is purpose?__  
 require lib/gollum.rb
 
 ### definition(line10-19)
