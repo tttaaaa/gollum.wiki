@@ -36,3 +36,12 @@ define default value that web server listens and default wiki-options.
 #### if irb(line182-240)
 
 #### if normal executions(line241-293)
+##### require gollum/app
+>require 'gollum/app'
+
+* read 'gollum/lib/gollum/app.rb'
+* set default option setting
+* if base_bath option didn't exists,run app.
+* if base_path option exists, use Rack.
+  * rack is web server interface [github](https://github.com/rack/rack)
+  * MapGollum is [mentioned](https://github.com/tttaaaa/gollum/wiki/Gollum-via-Rack)
